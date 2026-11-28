@@ -1,0 +1,11 @@
+{
+  "source_file": "eaglercraft1-8.html",
+  "source_note": "HTML header states this file is from 10/17/2026",
+  "engine_script": "inline script containing eaglercraftXClientScriptElement and TeaVM runtime",
+  "engine_bytes": 22605146,
+  "engine_sha256": "9486eafbc3930e21a945e8e3ff5c41ab365dc212e38169f5a4f2d54d776cb00c",
+  "assets_format": "Eagler EPK v2.0 (not ZIP/base64 ZIP)",
+  "assets_bytes": 9202347,
+  "assets_sha256": "8f74627831dae35592e6a7c056550117638f46b224d1f2d874487d5b7e9d85a5",
+  "assets_header": "EAGPKG$$\u0006ver2.0\nassets.epk\u0000R\n\n #  Eagler EPK v2.0 (c) 2026 lax1d"
+}
